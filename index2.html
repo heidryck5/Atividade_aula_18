@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atividade 2</title>
+    <script>
+        class ControleDeEstoque {
+    quantidade = 0;
+
+    get quantidade() {
+        return this.quantidade;
+    }
+
+    set quantidade(novoValor) {
+        if (novoValor >= 0) {
+            this.quantidade = novoValor;
+        } else {
+            console.error("Erro: Valor inválido!");
+        }
+    }
+}
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

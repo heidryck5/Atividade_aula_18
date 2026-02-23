@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atividade 5 </title>
+    <script>
+        class Cofre {
+    saldo = 0;
+    historico = [];
+
+    set saldo(novoValor) {
+        if (typeof novoValor === 'number' && novoValor >= 0) {
+            this.saldo = novoValor;
+            this.historico.push(`Saldo alterado para ${novoValor}`);
+        }
+    }
+
+    extrato() {
+        this.historico.forEach(item => console.log(item));
+    }
+}
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
